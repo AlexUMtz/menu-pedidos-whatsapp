@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Archivos subidos y datos locales
+uploads/
+*.sqlite3
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.dbs
